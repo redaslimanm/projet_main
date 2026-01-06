@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendezy | Réservez vos rendez-vous</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="Dashboard.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="app-header" id="main-header">
+        <div class="header-left">
+            <div class="glogo">
+                <img src="img/LogoRendezy.png" alt="">
+                <div class="logo">Rendezy</div>
+            </div>
+
+            
+            <nav class="main-nav" id="main-nav">
+    <a href="./Dashboard.html" >Dashboard</a>
+    <a href="./Rendez_vs.html">Rendez-vous</a>
+    <a href="#" class="active">Services</a>
+</nav>
+        </div>
+
+        <div class="header-right">
+            <button class="icon-btn" id="notif-btn">
+                <i data-lucide="bell"></i>
+            </button>
+
+            <button class="icon-btn" id="mail-btn">
+                <i data-lucide="mail"></i>
+            </button>
+
+            <!-- USER MENU -->
+            <div class="user-menu">
+    <div class="avatar" id="avatar-btn">LV</div>
+
+    <div class="dropdown-menu" id="avatar-menu">
+        <div class="avatar" id="avatar-btn">LV</div>
+        <p class="username" id="username">La Victorieuse</p>
+
+        <button class="dropdown-btn" id="edit-profile-btn">
+            <i data-lucide="edit-3"></i>
+            Modifier le profil
+        </button>
+
+<a href="./historique.html" class="dropdown-btn istorique" id="history-btn" onclick="window.location.href='historique.html'">
+    <i data-lucide="clock"></i> Historique
+</a>
+
+
+        <a href="./login.html" class="dropdown-btn logout-btn" id="logout-btn">
+            <i data-lucide="log-out"></i>
+            Déconnexion
+        </a>
+
+        
+    </div>
+</div>
+
+        </div>
+    </header>
+
+
+    </section>
+<h2>   </h2>
+    <!-- ===== SERVICES ===== -->
+  <section class="services fade-in" id="services">
+  <h2>Services disponibles</h2>
+
+  <div class="floating-bubbles"></div>
+
+  <div class="services-grid">
+
+    <a href="SMedecins.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80">
+      <i data-lucide="stethoscope"></i>
+      <span>Médecins</span>
+    </a>
+
+    <a href="SCoiffeurs.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1600948836101-f9ffda59d250">
+      <i data-lucide="scissors"></i>
+      <span>Coiffeurs</span>
+    </a>
+
+    <a href="SGarages.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+      <i data-lucide="car"></i>
+      <span>Garages</span>
+    </a>
+
+    <a href="SAdministrations.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+      <i data-lucide="building-2"></i>
+      <span>Administrations</span>
+    </a>
+
+    <a href="SAvocats.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1593115057322-e94b77572f20?auto=format&fit=crop&w=900&q=80">
+      <i data-lucide="scale"></i>
+      <span>Avocats</span>
+    </a>
+
+    <a href="SDentistes.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80">
+      <i data-lucide="tooth"></i>
+      <span>Dentistes</span>
+    </a>
+
+    <a href="SOpticiens.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80">
+      <i data-lucide="eye"></i>
+      <span>Opticiens</span>
+    </a>
+
+    <a href="SEstheticiens.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9">
+      <i data-lucide="sparkles"></i>
+      <span>Esthéticien(ne)s</span>
+    </a>
+
+    <a href="SKinesitherapeutes.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=900&q=80">
+      <i data-lucide="activity"></i>
+      <span>Kinésithérapeutes</span>
+    </a>
+
+    <a href="SLaboratoires.html" class="service-box"
+       data-bg="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80">
+      <i data-lucide="flask-conical"></i>
+      <span>Laboratoires</span>
+    </a>
+    <!--<a href="hotels.html" class="service-box" data-bg="https://images.unsplash.com/photo-1501117716987-c8e0a39720b0?auto=format&fit=crop&w=1200&q=80">
+  <i data-lucide="hotel"></i>
+  <span>Hôtels</span>
+</a>
+
+<a href="restaurants.html" class="service-box" data-bg="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80">
+  <i data-lucide="coffee"></i>
+  <span>Restaurants</span>
+</a>
+-->
+
+    <a href="#autres" class="service-box"
+      data-bg="https://images.unsplash.com/photo-1614851099511-773084f6911d?auto=format&fit=crop&w=900&q=80"> 
+      <i data-lucide="briefcase"></i> 
+      <span>Autres services</span> 
+    </a>
+
+  </div>
+</section>
+
+
+
+   
+
+
+    <!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Rendezy</h4>
+      <p>© 2026 Rendezy. Tous droits réservés.</p>
+      <p>Votre plateforme pour réserver facilement vos services.</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="./SMedecins.html">Médecins</a></li>
+        <li><a href="./SCoiffeurs.html">Coiffeurs</a></li>
+        <li><a href="./SGarages.html">Garages</a></li>
+        <li><a href="./SAdministrations.html">Administrations</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Liens utiles</h4>
+      <ul>
+        <li><a href="About.html">À propos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="Terms.html">Conditions d'utilisation</a></li>
+        <li><a href="po.html">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+  <h4>Contact</h4>
+
+  <p>
+     Email :
+    <a href="mailto:mabrouki.maryem37@gmail.com@gmail.com">Rendezy@gmail.com</a>
+  </p>
+
+  <p>
+     WhatsApp :
+    <a href="https://wa.me/212642683395" target="_blank">
+      +212 6 42 68 33 95
+    </a>
+  </p>
+
+  
+   <p>
+     Instagram :
+    <a href="https://www.instagram.com/yam_ouki_?igsh=MXJjY3MwOWdlaHhhdA==" target="_blank" >
+      @Rendezy
+    </a>
+  </p>
+
+  </div>
+</footer>
+
+
+    <!-- JS -->
+    <script src="./Dashboard.js"></script>
+</body>
+
+</html>
